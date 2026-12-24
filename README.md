@@ -13,7 +13,7 @@ I research when we can trust an LLM's judgment about students, in grading, tutor
 
 ## Papers
 
-- Xu, Z., Khatri, V., Dai, Y., Liu, X., Li, S., Zhang, X., & Yu, R. (2026). Enhancing LLM-Based Data Annotation with Error Decomposition. LAK 2026. Best Full Paper Nominee. [Paper](https://doi.org/10.1145/3785022.3785070)
+- Xu, Z., Khatri, V., Dai, Y., Liu, X., Li, S., Zhang, X., & Yu, R. (2026). Enhancing LLM-Based Data Annotation with Error Decomposition. LAK 2026. Best Full Paper Nominee. [Paper](https://doi.org/10.1145/3785022.3785070) and [code](https://github.com/AEQUITAS-Lab/Data-Annotation-LAK-2026)
 - Khatri, V., Cusimano, A., Swiecki, Z., Xu, Z., Liu, X., & Yu, R. (2027). From Diagnosis to Redesign: Using Quantitative Ethnography to Improve Multi-Agent LLM Reasoning. ICQE 2026. [Paper](https://doi.org/10.1007/978-3-032-44026-6_36)
 - Khatri, V., Tajik, E., Shahrokhian, B., & Borchers, C. (2027). Large Language Model Disagreement Reflects Code Definition Complexity and Human Coding Difficulty. Short paper accepted at LAK 2027. [Preprint](https://arxiv.org/abs/2612.19378) and [code](https://github.com/lapslab/disagreement-trace-tool)
 
