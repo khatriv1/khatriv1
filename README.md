@@ -20,7 +20,7 @@ I research when we can trust an LLM's judgment about students, in grading, tutor
 ## Code
 
 - [disagreement-trace-tool](https://github.com/lapslab/disagreement-trace-tool): code for the LAK 2027 short paper
-- [mathdial_evaluation](https://github.com/khatriv1/mathdial_evaluation), [bloom_taxonomy_evaluation](https://github.com/khatriv1/bloom_taxonomy_evaluation), [course-alignment-evaluation](https://github.com/khatriv1/course-alignment-evaluation) and [go_emotion_evaluation](https://github.com/khatriv1/go_emotion_evaluation): LLM annotation experiments that compare prompting techniques
+- [llm-annotation-evaluation](https://github.com/khatriv1/llm-annotation-evaluation): LLM annotation experiments that compare prompting techniques on four tasks (Bloom's Taxonomy, course alignment, GoEmotions and MathDial)
 
 ## Links
 
